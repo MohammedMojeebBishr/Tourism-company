@@ -1,27 +1,29 @@
+---
+
 # ✈️ Paris Tourism Website
 
-موقع **شركة باريس للسياحة والسفر** بتصميم عصري وجذاب يتيح للعملاء استكشاف الرحلات السياحية وحجز البرامج بكل سهولة وراحة.
+The **Paris Tourism and Travel Company** website is designed with a modern and attractive style, allowing customers to explore travel packages and book trips easily and comfortably.
 
 ---
 
-## 📌 نبذة عن المشروع
+## 📌 About the Project
 
-هذا المشروع عبارة عن **موقع إلكتروني لشركة باريس للسياحة والسفر** تم تصميمه وبرمجته لتقديم تجربة مميزة للمسافرين، من خلال عرض الرحلات والعروض السياحية بشكل منظم يساعد العملاء في اختيار الوجهة المناسبة بسهولة.
-
----
-
-## 🎯 أهداف الموقع
-
-* التعريف بشركة باريس وخدماتها السياحية
-* عرض الرحلات والبرامج السياحية باحترافية
-* تسهيل حجز الرحلات والتواصل مع العملاء
-* توفير تجربة استخدام سهلة وآمنة
-* إبراز العروض والخصومات الموسمية
-* تصميم متجاوب مع جميع الأجهزة
+This project is a **website for Paris Tourism and Travel Company** designed and developed to provide a unique experience for travelers by displaying trips and travel offers in an organized way, helping customers easily choose their preferred destination.
 
 ---
 
-## 💻 التقنيات المستخدمة
+## 🎯 Website Goals
+
+* Introduce Paris Tourism and its services
+* Display trips and travel programs professionally
+* Facilitate trip booking and customer communication
+* Provide an easy and secure user experience
+* Highlight seasonal offers and discounts
+* Responsive design for all devices
+
+---
+
+## 💻 Technologies Used
 
 * HTML
 * CSS
@@ -29,44 +31,44 @@
 
 ---
 
-## ✈️ أقسام الموقع
+## ✈️ Website Sections
 
-* الرحلات الداخلية
-* الرحلات الخارجية
-* الرحلات العائلية
-* العروض والخصومات
-* تواصل معنا
-
----
-
-## 🌍 المميزات
-
-* تصميم احترافي وجذاب مناسب لشركات السياحة
-* سهولة تصفح الرحلات والخدمات
-* إمكانية الحجز والاستفسار بسرعة
-* متجاوب مع جميع الأجهزة (Responsive)
-* سرعة تحميل وأداء ممتاز
-* واجهة مستخدم مريحة وسلسة
+* Domestic Trips
+* International Trips
+* Family Trips
+* Offers & Discounts
+* Contact Us
 
 ---
 
-## 👨‍💻 البرمجة والتصميم
+## 🌍 Features
 
-**محمد مجيب بشر**
+* Professional and attractive design suitable for tourism companies
+* Easy browsing of trips and services
+* Fast booking and inquiry system
+* Fully responsive design for all devices
+* Fast loading and excellent performance
+* Smooth and user-friendly interface
 
 ---
 
-## 📞 التواصل
+## 👨‍💻 Development & Design
+
+**Mohammed Mujeeb Bishr**
+
+---
+
+## 📞 Contact
 
 * 📱 +967 772062777
 * 📱 +967 782807337
 
 ---
 
-## 🚀 طريقة التشغيل
+## 🚀 How to Run
 
-1. قم بتحميل المشروع
-2. افتح ملف `index.html`
-3. ابدأ بتصفح الرحلات وحجز رحلتك القادمة
+1. Download the project
+2. Open the `index.html` file
+3. Start exploring trips and book your next journey
 
 ---
